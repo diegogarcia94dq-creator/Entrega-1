@@ -3,11 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyecto Coder JS</title>
-    <script defer src="main.js"></script>
+    <title>Gestor de Gastos</title>
+    <link rel="stylesheet" href="Estilos.css">
 </head>
 <body>
-    <h1>Proyecto Coder JS</h1>
-    <h2>Diego Quintero</h2>
+    <div class="container">
+        <h1>Gestor de Gastos</h1>
+        <h4>Diego Quintero</h4>
+        <input type="text" id="categoria" placeholder="Categoría">
+        <input type="number" id="monto" placeholder="Monto">
+        <div id="contenedorBotones">
+            <button id="btnAgregar">Agregar</button>
+            <button id="btnVaciar">Vaciar</button>
+        </div>
+        <ul id="listaGastos"></ul>
+        <p>Total: $<span id="total">0</span></p>
+    </div>
+    <script src="main.js"></script>
 </body>
 </html>

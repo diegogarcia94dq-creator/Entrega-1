@@ -1,0 +1,95 @@
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f4f6fb;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	min-height: 100vh;
+}
+
+.container {
+	background: #fff;
+	margin-top: 40px;
+	padding: 32px 28px 24px 28px;
+	border-radius: 12px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+	width: 350px;
+}
+
+h1 {
+	text-align: center;
+	color: #2d3a4b;
+	margin-bottom: 24px;
+}
+
+input, select {
+	width: 100%;
+	padding: 8px 10px;
+	margin-bottom: 12px;
+	border: 1px solid #d1d5db;
+	border-radius: 6px;
+	font-size: 1rem;
+	box-sizing: border-box;
+}
+
+#contenedorBotones {
+	display: flex;
+    justify-content: space-between ;
+	gap: 10px;
+	margin-bottom: 18px;
+}
+
+button {
+	background: #2d348b;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 8px 16px;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+button:hover {
+	background: #2563eb;
+}
+
+#listaGastos {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 18px 0;
+}
+
+#listaGastos li {
+	background: #f1f5f9;
+	margin-bottom: 8px;
+	padding: 10px 12px;
+	border-radius: 6px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 1rem;
+}
+
+#listaGastos button {
+	background: #f87171;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 4px 10px;
+	margin-left: 6px;
+	font-size: 0.95rem;
+	transition: background 0.2s;
+}
+
+#listaGastos button:hover {
+	background: #dc2626;
+}
+
+#total {
+	font-weight: bold;
+	color: #2563eb;
+	font-size: 1.2rem;
+}
